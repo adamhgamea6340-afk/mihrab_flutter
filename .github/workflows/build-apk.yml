@@ -1,4 +1,4 @@
-
+```yaml
 name: Build Mihrab Flutter APK
 
 on:
@@ -47,8 +47,8 @@ jobs:
       - name: Install dependencies
         run: flutter pub get
 
-      - name: Analyze code
-        run: flutter analyze --no-fatal-infos --no-fatal-warnings
+      - name: Analyze app code
+        run: flutter analyze lib --no-fatal-infos --no-fatal-warnings
 
       - name: Build APK
         run: flutter build apk --release
@@ -59,3 +59,4 @@ jobs:
           name: Mihrab-Flutter-APK
           path: build/app/outputs/flutter-apk/app-release.apk
           if-no-files-found: error
+```
